@@ -2,7 +2,7 @@
 
 > **Proyecto del curso EIF420O Inteligencia Artificial**, Universidad Nacional de Costa Rica (I ciclo de 2026). Autor: **Minor Brenes Aguilar** ([@MinorBA](https://github.com/MinorBA)).
 >
-> **Demo en vivo:** https://ml-studio-minorba.streamlit.app/No_Supervisado
+> **Demo en vivo:** https://ml-studio-minorba.streamlit.app
 >
 > **Datos de prueba:** la carpeta `datos/` trae los conjuntos de datos usados en el curso: diabetes, potabilidad del agua, precios de Toyota Corolla y derrames de petróleo.
 
