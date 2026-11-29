@@ -246,8 +246,8 @@ if not bench.empty:
             return ""
 
     styled = bench.style\
-        .applymap(color_silhouette, subset=["Silhouette"])\
-        .applymap(color_db,         subset=["Davies_Bouldin"])\
+        .map(color_silhouette, subset=["Silhouette"])\
+        .map(color_db,         subset=["Davies_Bouldin"])\
         .format(precision=4)
     st.dataframe(styled, use_container_width=True, hide_index=True)
 
