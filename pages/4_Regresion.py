@@ -301,8 +301,8 @@ if bench is not None and not bench.empty:
 
     st.dataframe(
         bench.style
-             .applymap(color_rmse, subset=["RMSE"])
-             .applymap(color_r2,   subset=["R2"])
+             .map(color_rmse, subset=["RMSE"])
+             .map(color_r2,   subset=["R2"])
              .format({c: "{:.4f}" for c in bench.columns if c != "Modelo"},
                      na_rep="N/A"),
         use_container_width=True, hide_index=True

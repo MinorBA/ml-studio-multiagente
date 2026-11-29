@@ -310,7 +310,7 @@ with tab_nulos:
             if "Sin nulos" in str(val): return "background-color:#dcfce7"
             return ""
         st.dataframe(
-            nulos_df.style.applymap(color_nulos, subset=["Estado"]),
+            nulos_df.style.map(color_nulos, subset=["Estado"]),
             use_container_width=True, hide_index=True
         )
 
